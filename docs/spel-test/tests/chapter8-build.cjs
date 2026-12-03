@@ -41,7 +41,7 @@ async function get(name){const n=name.split('?')[0];if(eight.scripts[n]!==undefi
  assert(pilot.includes("opera:'Operan'"));
  assert(meeting.includes('CAST.opera='));assert(meeting.includes("window.UPPDRAG_CH8_STORY?.dialogue"));
  assert(!meeting.includes('UPPDRAG_CH7_PILOT'));
- const intr=read('integration.js');assert(intr.includes('ch<=8'));assert(intr.includes('chapter8-pilot.html'));
+ const intr=read('integration.js');assert(intr.includes('UPPDRAG_CH8_BUILD.build(source,get)'));assert(intr.includes('chapter8-pilot.html'));
  const direct=intr.indexOf("if(ch===8&&!payload.extra['chapter8-pilot.html'])");
  assert(direct>0 && intr.indexOf('await window.UPPDRAG_CH7_LOADER.load();',direct)>direct && intr.indexOf('await window.UPPDRAG_CH8_LOADER.load();',direct)>intr.indexOf('await window.UPPDRAG_CH7_LOADER.load();',direct),'Direct chapter-eight link must load chapter seven first');
  console.log('PASS chapter8 assembled: '+scriptNames.length+' scripts, all compile, opera cast/route, chapter save, journal and dynamic dialogues');
