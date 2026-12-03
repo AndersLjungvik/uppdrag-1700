@@ -1,7 +1,12 @@
-# Independent classroom practice · 2.35.0
+# Independent classroom practice · 2.36.0
+
+Release 2.36.0, authorized on 3 December 2026, extends free classroom choice to
+chapters 1–10 and comparison/reload handling to generated chapters 6–10.
+See [the review and regression command](CHAPTER7_SELF_PRACTICE_REVIEW.md).
 
 The existing 6A/6B links (versions 2.7.1 and 2.9.0) and `only=4` default to
-independent practice. Chapters 1–6 are freely selectable; 7–10 stay closed.
+independent practice. The existing class links freely select chapters 1–10;
+explicit older `only=4` links retain their four-chapter scope.
 Objective answers retain the existing automatic checks. An unmatched open
 answer shows the pupil's answer, criteria and example, then lets the pupil edit
 for free or choose “Jag har jämfört – fortsätt”. No teacher code is required.

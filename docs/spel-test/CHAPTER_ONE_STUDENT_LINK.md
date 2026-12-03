@@ -1,4 +1,7 @@
-# Elevlänkar · fritt kapitelval 1–6 · 2.35.0
+# Elevlänkar · fritt kapitelval 1–10 · 2.36.0
+
+Utgåva 2.36.0 öppnar 1–10 med samma länkar och sparnycklar, enligt Anders
+publiceringsbeslut den 3 december 2026. Se [granskningen](CHAPTER7_SELF_PRACTICE_REVIEW.md).
 
 ## Klassernas delade länkar · bekräftade 2026-11-09
 
@@ -6,16 +9,16 @@ Anders har delat två olika elevlänkar, en till varje klass. Det är avsiktligt
 
 | Klass | Delad länk | Kapitelåtkomst |
 | --- | --- | --- |
-| 6A | https://andersljungvik.github.io/uppdrag-1700/spel-test/?only=1&chapter=1&v=2.7.1 | Fritt val mellan kapitel 1–6 |
-| 6B | https://andersljungvik.github.io/uppdrag-1700/spel-test/?only=1&chapter=1&v=2.9.0 | Fritt val mellan kapitel 1–6 |
+| 6A | https://andersljungvik.github.io/uppdrag-1700/spel-test/?only=1&chapter=1&v=2.7.1 | Fritt val mellan kapitel 1–10 |
+| 6B | https://andersljungvik.github.io/uppdrag-1700/spel-test/?only=1&chapter=1&v=2.9.0 | Fritt val mellan kapitel 1–10 |
 
-Från 2026-11-26 väljer eleverna fritt mellan de släppta kapitlen 1–6 via den synliga knappen **Välj kapitel**, utan krav på tidigare kapitels stämplar. Första öppningen visar kapitelvalet. Kapitel 6 släpps enligt Anders beslut den 26 november. Kapitel 7 och senare är fortsatt spärrade i elevlänkarna. Sexans 36 huvudfrågor och dess brev-/kartberättelse är bevarade. Äldre avsnitt nedan beskriver historiska funktioner och kapitelgränser.
+Från 2.36.0 väljer eleverna fritt mellan kapitel 1–10 via den synliga knappen **Välj kapitel**, utan krav på tidigare kapitels stämplar. Första öppningen visar kapitelvalet. Sexans 36 huvudfrågor och dess brev-/kartberättelse är bevarade. Sjuans senare områdesmanus och hantverkaruppdrag återstår. I nian nås de 24 frågorna via **Uppdragsbok → Minnesövningar**. Äldre avsnitt nedan beskriver historiska funktioner och kapitelgränser.
 
 Båda klasslänkarna behåller exakt samma `lesson.1.`-sparning. Kapitelval skriver inga konstgjorda svar, godkännanden eller stämplar. Lärling–gesäll–mästare inom ett kapitel kräver fortfarande kapitlets egna prestationer. Sparade svar, utkast, granskningsärenden, stämplar och resurser läses från de befintliga kapitelnycklarna.
 
 De ursprungliga bokmärkena med `only=1&chapter=1` återupptar nu elevens senast spelade kapitel. Menyns egna kapitelval är uttryckliga och respekteras. Eleven kan börja om det aktuella kapitlet i en separat omgång och återvända till sina ordinarie framsteg. Andra länkar som uttryckligen gäller bara ett eller två kapitel behåller sin tidigare begränsning.
 
-`node docs/spel-test/tests/class-links.cjs` och `node docs/spel-test/tests/free-chapter-choice.cjs` kontrollerar båda delade länkarna, direktstart utan föregående kapitel, verklig provstart, oförändrad nivåprogression inom kapitlet, byte och återbesök med sparade svar/stämplar, senaste kapitel, samt spärren för kapitel 7–10.
+`node docs/spel-test/tests/class-links.cjs` och `node docs/spel-test/tests/free-chapter-choice.cjs` kontrollerar båda delade länkarna, direktstart utan föregående kapitel, verklig provstart, oförändrad nivåprogression inom kapitlet, byte och återbesök med sparade svar/stämplar, senaste kapitel samt fri åtkomst till alla tio kapitel. Hela den valda regressionssviten körs med `node docs/spel-test/tests/run-classroom-regressions.cjs`.
 
 `node docs/spel-test/tests/chapter6-classroom.cjs` kör alla sexans 36 frågor genom de 12 arbetsbesöken, självjämförelse utan påhittat godkännande, omladdning och fysisk slutleverans. Den inre kapitelspärren följer den yttre elevåtkomsten utan att tidigare kapitel markeras som klara. Äldre uttryckliga länkar med `only=4` eller `only=5` utan klassernas versionsmarkörer behåller sin avgränsning.
 

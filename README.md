@@ -1,15 +1,15 @@
 # Uppdrag 1700 · Pappersstaden
 
-## Aktuell elevversion · 2.35.0 · 26 november 2026
+## Aktuell elevversion · 2.36.0 · 3 december 2026
 
-Den aktuella elevversionen ligger på **`/spel-test/`**. Kapitel 1–6 är öppna för fritt val och självträning. Kapitel 5, Gustavianska tiden, innehåller 15 bokkopplade huvuduppgifter på tre nivåer, repetition hos Rut och Elins daterade protokoll. Självträning kräver inget lärargodkännande. Träningsstämplar och den tidigare bedömda omgången sparas separat.
+Den aktuella elevversionen ligger på **`/spel-test/`**. Kapitel 1–10 är öppna för fritt val och självträning. Kapitel 5, Gustavianska tiden, innehåller 15 bokkopplade huvuduppgifter på tre nivåer, repetition hos Rut och Elins daterade protokoll. Självträning kräver inget lärargodkännande. Träningsstämplar och den tidigare bedömda omgången sparas separat.
 
 | Klass | Befintlig elevlänk |
 | --- | --- |
 | 6A | https://andersljungvik.github.io/uppdrag-1700/spel-test/?only=1&chapter=1&v=2.7.1 |
 | 6B | https://andersljungvik.github.io/uppdrag-1700/spel-test/?only=1&chapter=1&v=2.9.0 |
 
-Båda länkarna öppnar den aktuella koden och behåller samma sparnycklar. Välj **6. Livet på landet och i staden** med knappen **Välj kapitel**. Sexan innehåller brevet till Sigrid, bykartorna, 36 frågor på tre nivåer och slutleveransen av sidan till Maja. Vid ett öppet svar kan eleven jämföra och fortsätta själv; jämförelsen sparas som träning. Kapitel 7–10 är fortsatt prototyper utanför elevlänkarna. Se [elevlänkarnas status](docs/spel-test/CHAPTER_ONE_STUDENT_LINK.md) och [kapitel 6](docs/spel-test/CHAPTER6.md).
+Båda länkarna öppnar den aktuella koden och behåller samma sparnycklar. Välj valfritt kapitel med **Välj kapitel**. Kapitel 7–10 använder sina befintliga upplägg med 36, 18, 24 respektive 24 uppgifter. I kapitel 9 ligger frågorna under **Uppdragsbok → Minnesövningar** och är separata från brevberättelsen. Vid ett öppet svar kan eleven jämföra och fortsätta själv; jämförelsen sparas som träning. Sjuans senare områdesmanus och hantverkaruppdrag återstår. Se [granskning, tester och kvarvarande manusarbete](docs/spel-test/CHAPTER7_SELF_PRACTICE_REVIEW.md) samt [elevlänkarnas status](docs/spel-test/CHAPTER_ONE_STUDENT_LINK.md).
 
 Avsnitten nedan dokumenterar tidigare utvecklingsversioner och adresser.
 

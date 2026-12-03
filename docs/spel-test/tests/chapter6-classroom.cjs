@@ -39,11 +39,11 @@ function fixture(files,prior=new Map(),solo=true){
  const files=await build();assert.match(files['chapter6-pilot.html'],/!window\.UPPDRAG_CHAPTER_PROGRESS_ALLOWED\?\.\(\)/);
  for(const version of ['2.7.1','2.9.0']){
   const memory=new Map([[original+'lastChapter','5'],[original+'uppdrag1700.ch5-real-world.20261020.v1','{"v":2,"complete":false,"daler":7,"draft":"Mitt svar","record":[]}']]),before=[...memory];
-  const a=access('?only=1&chapter=1&v='+version,memory);assert.equal(a.lessonLimit,6);assert.equal(a.prefix(),practice);assert(a.selfPractice);assert.equal(a.initialChapter(),5);
-  for(let ch=1;ch<=6;ch++){assert(a.available(ch));assert(a.progressAllowed(ch));}for(let ch=7;ch<=10;ch++)assert.equal(a.available(ch),false);
+  const a=access('?only=1&chapter=1&v='+version,memory);assert.equal(a.lessonLimit,10);assert.equal(a.prefix(),practice);assert(a.selfPractice);assert.equal(a.initialChapter(),5);
+  for(let ch=1;ch<=10;ch++){assert(a.available(ch));assert(a.progressAllowed(ch));}for(let ch=7;ch<=10;ch++)assert.equal(a.available(ch),true);
   for(const[k,v]of before){assert.equal(memory.get(k),v);assert.equal(memory.get(practice+k.slice(original.length)),v);}
   a.write('lastChapter','6');const saved=[...memory];assert.equal(access('?only=1&chapter=1&v='+version,memory).initialChapter(),6);assert.deepEqual([...memory],saved);
-  const assessed=access('?only=1&chapter=6&v='+version+'&practice=0&teacher=1&testChapter=7',memory);assert.equal(assessed.prefix(),original);assert.equal(assessed.teacher,false);assert.equal(assessed.chapterTest,0);assert(assessed.available(6));assert.equal(assessed.available(7),false);
+  const assessed=access('?only=1&chapter=6&v='+version+'&practice=0&teacher=1&testChapter=7',memory);assert.equal(assessed.prefix(),original);assert.equal(assessed.teacher,false);assert.equal(assessed.chapterTest,0);assert(assessed.available(6));assert.equal(assessed.available(7),true);
  }
  for(const limit of [4,5]){const a=access('?only='+limit+'&chapter='+limit);assert.equal(a.lessonLimit,limit);assert.equal(a.available(limit+1),false);}
  const sentinels=new Map([['uppdrag1700.ch5-real-world.20261020.v1','{"v":2,"complete":false,"daler":7,"draft":"Bevarat femmanssvar","record":[]}'],['uppdrag1700.ch5-marstrand-letter.20261020.v1','{"version":1,"phase":"carrying"}']]);
@@ -74,5 +74,5 @@ function fixture(files,prior=new Map(),solo=true){
  h.p.persist();h=fixture(files,h.memory);assert(h.p.state.complete,'completion survives reload');assert.equal(h.p.state.record.length,36);assert(!h.p.state.record.some(r=>r.assessment==='teacher-approved'));
  // The retained assessed mode does not accept the self-comparison action.
  const assessed=fixture(files,new Map(),false);assessed.room('cafe');assessed.p.acceptMajaMission();assessed.p.state.ch6MapSolved=true;assessed.room('farm');assessed.p.enterMemory();const n=assessed.p.state.record.length;assessed.p.recall.action('rc-practice-next');assert.equal(assessed.p.state.record.length,n);
- console.log('PASS chapter 6 classroom: both existing bookmarks, six free chapters, chapters 7–10 blocked, original/practice save isolation, authorized inner gate, 36 real questions through 12 generated visits, 8 self-comparisons without false assessment, reload, physical final delivery, preserved chapter-five answers/letter and retained assessed mode');
+ console.log('PASS chapter 6 classroom: both existing bookmarks, ten free chapters, original/practice save isolation, authorized inner gate, 36 real questions through 12 generated visits, 8 self-comparisons without false assessment, reload, physical final delivery, preserved chapter-five answers/letter and retained assessed mode');
 })().catch(e=>{console.error(e);process.exitCode=1;});
